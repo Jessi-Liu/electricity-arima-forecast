@@ -1,0 +1,2 @@
+Historical CAGR 1920-1970 : 6.95% / yr
+Model drift (implied growth): 6.95% / yr

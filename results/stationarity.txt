@@ -1,0 +1,11 @@
+Stationarity diagnostics
+==================================================
+
+ADF (H0: unit root / non-stationary)
+  level : stat=  2.7343  p=1.0000
+  log   : stat= -2.7596  p=0.2122
+  dlog  : stat= -3.4911  p=0.0404
+
+KPSS (H0: stationary)
+  log   : stat=  1.1249  p=0.0100
+  dlog  : stat=  0.0754  p=0.1000
